@@ -1,1 +1,1 @@
-Welcome to the attalitec-test wiki!
+Welcome to the scaling startups wiki!
